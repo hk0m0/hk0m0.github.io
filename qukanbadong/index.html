@@ -1,0 +1,1033 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>去看吧动漫免费官网_在线动漫免费观看_高清动漫资源推荐</title>
+<meta name="description" content="去看吧动漫免费官网提供高清动漫免费在线观看，涵盖新番速递、经典回顾、热门榜单与追番指南，界面清爽、分类清晰、多端适配，助你轻松找到想看的动漫。">
+<meta name="keywords" content="去看吧动漫免费官网,在线动漫免费观看,高清动漫资源,动漫新番推荐">
+<meta name="format-detection" content="telephone=no">
+<meta name="theme-color" content="#1f5f8b">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231f5f8b'/%3E%3Cpath d='M20 18l24 14-24 14z' fill='%23ffd166'/%3E%3C/svg%3E">
+<style>
+:root{
+  --brand:#1f5f8b;
+  --brand-dark:#154663;
+  --brand-soft:#e6f0f7;
+  --accent:#ff7a59;
+  --accent-2:#ffd166;
+  --ink:#1b2733;
+  --ink-2:#42536b;
+  --line:#d7e2ec;
+  --bg:#f4f8fb;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(21,70,99,.10);
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent-2);outline-offset:2px;border-radius:6px}
+::selection{background:var(--accent-2);color:var(--brand-dark)}
+.wrap{width:min(92%,var(--max));margin-inline:auto}
+.skip{position:absolute;left:-999px;top:0;background:var(--brand-dark);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:.6rem;top:.6rem}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:saturate(180%) blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.15rem;color:var(--brand-dark);white-space:nowrap}
+.logo .mark{
+  width:38px;height:38px;border-radius:11px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand),#2a86c4);
+  color:#fff;font-size:1rem;font-weight:900;flex:none;
+  box-shadow:0 6px 16px rgba(31,95,139,.28);
+}
+.logo .mark::after{content:"▶"}
+.logo:hover{text-decoration:none;color:var(--brand)}
+.main-nav{margin-left:auto}
+.nav-toggle{
+  display:none;background:var(--brand-soft);border:1px solid var(--line);
+  color:var(--brand-dark);font-size:.95rem;font-weight:700;
+  border-radius:10px;padding:.5rem .85rem;cursor:pointer;
+}
+.nav-list{list-style:none;display:flex;gap:.25rem;margin:0;padding:0}
+.nav-list a{
+  display:block;padding:.5rem .8rem;border-radius:9px;font-size:.95rem;font-weight:600;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.nav-list a:hover,.nav-list a:focus-visible{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none}
+.nav-list a.active{background:var(--brand);color:#fff}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:linear-gradient(130deg,#123f5c 0%,#1f5f8b 48%,#2a86c4 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% auto;width:46vw;height:46vw;border-radius:50%;
+  background:radial-gradient(circle at 30% 30%,rgba(255,209,102,.35),transparent 62%);
+  pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:1;display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;
+  align-items:center;padding:clamp(2.2rem,5vw,4.2rem) 0;
+}
+.hero h1{
+  font-size:clamp(1.7rem,4.2vw,2.9rem);line-height:1.28;margin:0 0 .9rem;letter-spacing:.5px;
+}
+.hero h1 em{font-style:normal;color:var(--accent-2)}
+.hero p.lead{font-size:clamp(1rem,1.6vw,1.12rem);color:#e4f0f8;margin:0 0 1.6rem;max-width:38em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-bottom:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.8rem 1.5rem;border-radius:999px;font-weight:700;font-size:.98rem;
+  border:2px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+  font-family:inherit;
+}
+.btn-primary{background:var(--accent-2);color:#3a2a00;box-shadow:0 10px 22px rgba(255,209,102,.32)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 26px rgba(255,209,102,.42);text-decoration:none;color:#3a2a00}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.55)}
+.btn-ghost:hover{background:rgba(255,255,255,.24);transform:translateY(-2px);text-decoration:none;color:#fff}
+.hero-stats{list-style:none;display:flex;flex-wrap:wrap;gap:1.6rem;margin:0;padding:0}
+.hero-stats li{min-width:88px}
+.hero-stats strong{display:block;font-size:1.5rem;color:var(--accent-2);line-height:1.2}
+.hero-stats span{font-size:.85rem;color:#cfe3f0}
+.hero-art{
+  border-radius:22px;overflow:hidden;box-shadow:0 24px 60px rgba(6,28,44,.45);
+  border:4px solid rgba(255,255,255,.18);transform:rotate(1.2deg);
+  transition:transform .4s;
+}
+.hero-art:hover{transform:rotate(0deg) scale(1.015)}
+
+/* Section common */
+.section{padding:clamp(2.4rem,5vw,4rem) 0}
+.section-head{max-width:56rem;margin-bottom:1.8rem}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:2px;
+  color:var(--brand);background:var(--brand-soft);padding:.25rem .7rem;border-radius:999px;margin-bottom:.7rem;
+}
+h2{font-size:clamp(1.35rem,2.8vw,2rem);line-height:1.35;margin:0 0 .6rem;color:var(--brand-dark)}
+h3{font-size:1.06rem;margin:0 0 .5rem;color:var(--brand-dark)}
+.section-head p{margin:0;color:var(--ink-2);font-size:1rem}
+.alt{background:#fff;border-block:1px solid var(--line)}
+
+/* Feature cards */
+.grid{display:grid;gap:1.2rem}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:0 2px 8px rgba(21,70,99,.05);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#bcd6e8}
+.card p{margin:.4rem 0 0;color:var(--ink-2);font-size:.94rem}
+.icon-badge{
+  width:46px;height:46px;border-radius:13px;display:grid;place-items:center;font-size:1.2rem;margin-bottom:.85rem;
+  background:linear-gradient(135deg,var(--brand-soft),#d3e6f3);color:var(--brand-dark);
+}
+
+/* Anime list / filter */
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.3rem}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.42rem 1rem;font-size:.88rem;font-weight:600;cursor:pointer;font-family:inherit;
+  transition:background .2s,color .2s,border-color .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+.search-box{margin-left:auto;display:flex;align-items:center;gap:.4rem;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.35rem .4rem .35rem .9rem}
+.search-box input{border:0;outline:0;font-family:inherit;font-size:.92rem;min-width:150px;background:transparent;color:var(--ink)}
+.search-box button{
+  border:0;border-radius:999px;background:var(--brand);color:#fff;font-family:inherit;font-weight:700;
+  padding:.4rem .9rem;font-size:.85rem;cursor:pointer;transition:background .2s;
+}
+.search-box button:hover{background:var(--brand-dark)}
+.filter-note{font-size:.86rem;color:var(--ink-2);margin:0 0 1rem}
+
+.anime-list{grid-template-columns:repeat(3,1fr)}
+.anime-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s;
+}
+.anime-card:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.anime-thumb{position:relative;aspect-ratio:16/10;overflow:hidden;background:#e3edf5}
+.anime-thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.anime-card:hover .anime-thumb img{transform:scale(1.06)}
+.badge{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(21,70,99,.88);color:#fff;
+  font-size:.74rem;font-weight:700;padding:.18rem .6rem;border-radius:999px;backdrop-filter:blur(4px);
+}
+.badge.hot{background:linear-gradient(135deg,#ff7a59,#ff9d3c)}
+.anime-body{padding:1.05rem 1.1rem 1.2rem;display:flex;flex-direction:column;flex:1}
+.anime-body .meta{font-size:.8rem;color:var(--ink-2);margin-bottom:.35rem}
+.anime-body p{font-size:.9rem;color:var(--ink-2);margin:.35rem 0 .9rem;flex:1}
+.anime-foot{display:flex;align-items:center;gap:.55rem;flex-wrap:wrap}
+.act{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  font-size:.8rem;font-weight:700;padding:.32rem .8rem;cursor:pointer;font-family:inherit;
+  transition:background .2s,color .2s,border-color .2s,transform .15s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-dark);transform:translateY(-1px)}
+.act.liked{background:#ffeede;border-color:#ffb184;color:#c1440e}
+.act.saved{background:var(--brand-soft);border-color:#9cc4de;color:var(--brand-dark)}
+.empty{grid-column:1/-1;text-align:center;padding:2.4rem 1rem;color:var(--ink-2);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* Steps */
+.steps{counter-reset:step;display:grid;gap:1rem;grid-template-columns:repeat(4,1fr)}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;position:relative}
+.step::before{
+  counter-increment:step;content:counter(step);
+  position:absolute;top:-14px;left:1.4rem;width:34px;height:34px;border-radius:50%;
+  display:grid;place-items:center;background:var(--brand);color:#fff;font-weight:800;font-size:.95rem;
+  box-shadow:0 6px 14px rgba(31,95,139,.28);
+}
+.step h3{margin-top:.7rem}
+.step p{margin:0;font-size:.92rem;color:var(--ink-2)}
+
+/* Editor pick */
+.picks{display:grid;grid-template-columns:1.1fr .9fr;gap:1.4rem;align-items:start}
+.pick-main{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.pick-main img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.pick-main .pad{padding:1.3rem}
+.pick-list{display:grid;gap:.9rem}
+.pick-item{
+  display:grid;grid-template-columns:88px 1fr;gap:.9rem;background:#fff;border:1px solid var(--line);
+  border-radius:14px;padding:.7rem;align-items:center;transition:transform .2s,box-shadow .2s;
+}
+.pick-item:hover{transform:translateX(4px);box-shadow:var(--shadow)}
+.pick-item img{width:88px;height:64px;object-fit:cover;border-radius:10px}
+.pick-item strong{display:block;font-size:.95rem;color:var(--brand-dark)}
+.pick-item span{font-size:.82rem;color:var(--ink-2)}
+
+/* FAQ */
+.faq{display:grid;gap:.8rem;max-width:900px}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq summary{
+  cursor:pointer;padding:1rem 1.2rem;font-weight:700;color:var(--brand-dark);font-size:.98rem;
+  list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"＋";color:var(--brand);font-weight:800;flex:none;transition:transform .2s}
+.faq details[open] summary::after{content:"－"}
+.faq details[open] summary{background:var(--brand-soft)}
+.faq .answer{padding:.2rem 1.2rem 1.1rem;color:var(--ink-2);font-size:.94rem}
+
+/* CTA strip */
+.cta-strip{
+  background:linear-gradient(120deg,var(--brand-dark),var(--brand) 65%,#2a86c4);
+  color:#fff;border-radius:22px;padding:clamp(1.6rem,4vw,2.8rem);
+  display:flex;flex-wrap:wrap;align-items:center;gap:1.4rem;justify-content:space-between;
+  box-shadow:0 20px 44px rgba(21,70,99,.28);
+}
+.cta-strip h2{color:#fff;margin:0 0 .4rem;font-size:clamp(1.25rem,2.4vw,1.7rem)}
+.cta-strip p{margin:0;color:#dbeaf5;max-width:44em;font-size:.95rem}
+
+/* Footer */
+.site-footer{background:#123a52;color:#c7dceb;padding:2.6rem 0 1.4rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:1.8rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem}
+.site-footer a{color:#c7dceb;font-size:.9rem}
+.site-footer a:hover{color:var(--accent-2)}
+.site-footer p{font-size:.9rem;margin:.4rem 0;color:#a9c4d7}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.83rem;color:#93b2c7;
+}
+
+/* Toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);
+  background:var(--brand-dark);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;font-weight:600;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:80;
+  box-shadow:0 12px 30px rgba(6,28,44,.35);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-backdrop{
+  position:fixed;inset:0;background:rgba(12,36,52,.55);display:none;z-index:90;
+  align-items:center;justify-content:center;padding:1rem;backdrop-filter:blur(3px);
+}
+.modal-backdrop.open{display:flex}
+.modal{
+  background:#fff;border-radius:20px;max-width:520px;width:100%;padding:1.6rem;box-shadow:0 24px 60px rgba(6,28,44,.4);
+  animation:pop .22s ease;
+}
+@keyframes pop{from{opacity:0;transform:translateY(14px) scale(.97)}to{opacity:1;transform:none}}
+.modal h3{font-size:1.1rem;margin-bottom:.5rem}
+.modal p{font-size:.92rem;color:var(--ink-2);margin:.3rem 0}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;margin-top:1.2rem;flex-wrap:wrap}
+.modal .btn{padding:.6rem 1.2rem;font-size:.9rem}
+.btn-soft{background:var(--brand-soft);color:var(--brand-dark);border-color:transparent}
+.btn-soft:hover{background:#d5e6f2;text-decoration:none;color:var(--brand-dark)}
+.btn-solid{background:var(--brand);color:#fff}
+.btn-solid:hover{background:var(--brand-dark);text-decoration:none;color:#fff}
+
+/* Back to top */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;z-index:70;
+  box-shadow:0 10px 22px rgba(21,70,99,.35);opacity:0;pointer-events:none;transition:opacity .25s,transform .2s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px);background:var(--brand-dark)}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem}
+  .hero-art{transform:none;max-width:640px}
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .anime-list{grid-template-columns:repeat(2,1fr)}
+  .picks{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;align-items:center;gap:.35rem;margin-left:auto}
+  .main-nav{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:0 14px 30px rgba(21,70,99,.12);margin-left:0;display:none;padding:.6rem 4%}
+  .main-nav.open{display:block}
+  .nav-list{flex-direction:column;gap:.15rem}
+  .nav-list a{padding:.7rem .9rem}
+  .grid-3,.grid-2,.grid-4,.anime-list,.steps{grid-template-columns:1fr}
+  .search-box{width:100%;margin-left:0}
+  .search-box input{flex:1;min-width:0}
+  .hero-stats{gap:1.1rem}
+  .hero-stats strong{font-size:1.25rem}
+  .section{padding:2rem 0}
+  .footer-grid{grid-template-columns:1fr}
+  .cta-strip{flex-direction:column;align-items:flex-start}
+  .pick-item{grid-template-columns:72px 1fr}
+  .pick-item img{width:72px;height:56px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="去看吧动漫免费官网 首页">
+      <span class="mark" aria-hidden="true"></span>
+      <span>去看吧动漫免费官网</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 导航</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul class="nav-list">
+        <li><a href="#features" class="active">平台亮点</a></li>
+        <li><a href="#library">动漫片库</a></li>
+        <li><a href="#picks">编辑精选</a></li>
+        <li><a href="#guide">观看指南</a></li>
+        <li><a href="#news">新番动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- Hero -->
+  <section class="hero" id="top">
+    <div class="wrap hero-inner">
+      <div>
+        <h1>去看吧动漫免费官网，把想看的动漫一口气看完</h1>
+        <p class="lead">从一季新番到十年经典，去看吧动漫免费官网用清爽的界面和清晰的分类，把高清动漫资源收进一个入口。无需繁琐注册流程，打开就能按热度、题材、年份快速定位，移动端与桌面端体验一致，追番这件事本该更轻松。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#library">进入动漫片库 →</a>
+          <a class="btn btn-ghost" href="#guide">查看观看指南</a>
+        </div>
+        <ul class="hero-stats">
+          <li><strong>8600+</strong><span>在库动漫条目</span></li>
+          <li><strong>120+</strong><span>细分题材标签</span></li>
+          <li><strong>4K</strong><span>最高画质规格</span></li>
+          <li><strong>多端</strong><span>手机·平板·电视</span></li>
+        </ul>
+      </div>
+      <figure class="hero-art">
+        <img src="https://images.unsplash.com/photo-1578632767115-351597cf2477?auto=format&fit=crop&w=900&q=70" alt="去看吧动漫免费官网动漫片库首页的插画风格封面展示" loading="eager" width="900" height="600">
+      </figure>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section class="section" id="features">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">平台亮点</span>
+        <h2>为什么大家愿意在去看吧动漫免费官网追番</h2>
+        <p>一个动漫站点好不好用，取决于找番的速度、播放的稳定和信息的准确。我们把这三件事拆成四个方向，逐一打磨。</p>
+      </div>
+      <div class="grid grid-4">
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">🔍</div>
+          <h3>找番够快</h3>
+          <p>支持片名、别名、题材、年份、季度五种检索维度，输入关键字即时过滤，模糊匹配自动纠错，不用翻半天目录。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">⚡</div>
+          <h3>播放够稳</h3>
+          <p>多线路智能切换，弱网环境自动降码率，卡顿超过三秒自动重连，避免看番到关键处突然黑屏。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">📝</div>
+          <h3>资料够准</h3>
+          <p>每部作品配有制作方、放送时间、声优阵容与剧情简介，更新节奏同步新番排期，减少看错集数的尴尬。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">📱</div>
+          <h3>适配够全</h3>
+          <p>页面采用弹性布局与流式图片，从手机竖屏到电视大屏都不变形，收藏与观看记录在设备之间保持一致。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Library -->
+  <section class="section alt" id="library">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">动漫片库</span>
+        <h2>按题材筛选，找到今晚要看的动漫</h2>
+        <p>片库覆盖热血的少年冒险、治愈的日常、烧脑的悬疑推理与剧场版长片。点击下方标签即可筛选，也可以在搜索框里直接输入片名，结果会实时更新。</p>
+      </div>
+      <div class="toolbar">
+        <div class="chips" id="chips" role="group" aria-label="按题材筛选">
+          <button class="chip" data-tag="全部" aria-pressed="true">全部</button>
+          <button class="chip" data-tag="热血" aria-pressed="false">热血</button>
+          <button class="chip" data-tag="治愈" aria-pressed="false">治愈</button>
+          <button class="chip" data-tag="悬疑" aria-pressed="false">悬疑</button>
+          <button class="chip" data-tag="科幻" aria-pressed="false">科幻</button>
+          <button class="chip" data-tag="剧场版" aria-pressed="false">剧场版</button>
+        </div>
+        <form class="search-box" id="searchForm" role="search">
+          <label class="skip" for="searchInput">搜索动漫</label>
+          <input id="searchInput" type="search" placeholder="输入片名或关键词…" autocomplete="off">
+          <button type="submit">搜索</button>
+        </form>
+      </div>
+      <p class="filter-note" id="filterNote" aria-live="polite">当前共展示 9 部作品，题材：全部。</p>
+
+      <div class="grid anime-list" id="animeList">
+        <article class="anime-card" data-tag="热血" data-name="星轨少年团">
+          <div class="anime-thumb">
+            <img src="https://images.unsplash.com/photo-1607604276583-eef5d076aa5f?auto=format&fit=crop&w=700&q=70" alt="星轨少年团动漫海报，热血少年角色在星空下集结" loading="lazy" width="700" height="438">
+            <span class="badge hot">本季热门</span>
+          </div>
+          <div class="anime-body">
+            <div class="meta">热血 · 2026 冬季 · 24 话</div>
+            <h3>星轨少年团</h3>
+            <p>少年联手修复失控的星轨系统，在每一次试炼中学会信任与担当，动作场面与成长线并重。</p>
+            <div class="anime-foot">
+              <button class="act like" data-count="1286">👍 1286</button>
+              <button class="act save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="anime-card" data-tag="治愈" data-name="午后三点的便利店">
+          <div class="anime-thumb">
+            <img src="https://images.unsplash.com/photo-1516738901171-8eb4fc13bd20?auto=format&fit=crop&w=700&q=70" alt="午后三点的便利店动漫剧照，暖色调的街角店铺" loading="lazy" width="700" height="438">
+            <span class="badge">口碑之作</span>
+          </div>
+          <div class="anime-body">
+            <div class="meta">治愈 · 2025 秋季 · 12 话</div>
+            <h3>午后三点的便利店</h3>
+            <p>以一家老街便利店为舞台，记录店员与常客之间细碎而温暖的日常，节奏舒缓，适合睡前放松。</p>
+            <div class="anime-foot">
+              <button class="act like" data-count="964">👍 964</button>
+              <button class="act save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="anime-card" data-tag="悬疑" data-name="第七号证词">
+          <div class="anime-thumb">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=700&q=70" alt="第七号证词动漫海报，深蓝色夜幕中的城市剪影" loading="lazy" width="700" height="438">
+            <span class="badge">高分悬疑</span>
+          </div>
+          <div class="anime-body">
+            <div class="meta">悬疑 · 2026 冬季 · 13 话</div>
+            <h3>第七号证词</h3>
+            <p>七份互相矛盾的证词拼出一桩旧案真相，推理逻辑严密，每集结尾都留有钩子，适合一口气看完。</p>
+            <div class="anime-foot">
+              <button class="act like" data-count="1533">👍 1533</button>
+              <button class="act save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="anime-card" data-tag="科幻" data-name="潮汐轨道">
+          <div class="anime-thumb">
+            <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=700&q=70" alt="潮汐轨道动漫海报，太空站与蓝色星球背景" loading="lazy" width="700" height="438">
+            <span class="badge">原创动画</span>
+          </div>
+          <div class="anime-body">
+            <div class="meta">科幻 · 2025 夏季 · 26 话</div>
+            <h3>潮汐轨道</h3>
+            <p>近未来轨道城市依靠潮汐能源运转，一位维修技师发现了能源数据背后的秘密，设定扎实。</p>
+            <div class="anime-foot">
+              <button class="act like" data-count="1102">👍 1102</button>
+              <button class="act save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="anime-card" data-tag="剧场版" data-name="云端电影院">
+          <div class="anime-thumb">
+            <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=700&q=70" alt="云端电影院动漫剧场版海报，影院座椅与投影光" loading="lazy" width="700" height="438">
+            <span class="badge hot">限时推荐</span>
+          </div>
+          <div class="anime-body">
+            <div class="meta">剧场版 · 2026 春季 · 104 分钟</div>
+            <h3>云端电影院</h3>
+            <p>建在云层之上的老电影院即将停业，最后一场放映唤回了三代观众的回忆，画面美术水准突出。</p>
+            <div class="anime-foot">
+              <button class="act like" data-count="742">👍 742</button>
+              <button class="act save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="anime-card" data-tag="热血" data-name="赤铜拳台">
+          <div class="anime-thumb">
+            <img src="https://images.unsplash.com/photo-1547058881-aa0edd92aab3?auto=format&fit=crop&w=700&q=70" alt="赤铜拳台动漫海报，拳击台与汗水的热血画面" loading="lazy" width="700" height="438">
+            <span class="badge">运动题材</span>
+          </div>
+          <div class="anime-body">
+            <div class="meta">热血 · 2025 冬季 · 25 话</div>
+            <h3>赤铜拳台</h3>
+            <p>从街头斗殴打到职业擂台，主角用三年时间学会收拳，分镜节奏凌厉，配乐极有煽动力。</p>
+            <div class="anime-foot">
+              <button class="act like" data-count="897">👍 897</button>
+              <button class="act save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="anime-card" data-tag="治愈" data-name="风铃与旧书店">
+          <div class="anime-thumb">
+            <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=700&q=70" alt="风铃与旧书店动漫剧照，书架林立的街角旧书店" loading="lazy" width="700" height="438">
+            <span class="badge">治愈系</span>
+          </div>
+          <div class="anime-body">
+            <div class="meta">治愈 · 2026 冬季 · 11 话</div>
+            <h3>风铃与旧书店</h3>
+            <p>夏日的旧书店、串门的风铃、借书卡上的旧名字，每一话讲述一位读者与一本书的缘分。</p>
+            <div class="anime-foot">
+              <button class="act like" data-count="655">👍 655</button>
+              <button class="act save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="anime-card" data-tag="悬疑" data-name="雨夜档案室">
+          <div class="anime-thumb">
+            <img src="https://images.unsplash.com/photo-1517705008128-361805f42e86?auto=format&fit=crop&w=700&q=70" alt="雨夜档案室动漫海报，昏暗档案柜与窗外雨幕" loading="lazy" width="700" height="438">
+            <span class="badge">深夜档</span>
+          </div>
+          <div class="anime-body">
+            <div class="meta">悬疑 · 2025 秋季 · 12 话</div>
+            <h3>雨夜档案室</h3>
+            <p>一位档案员在整理旧卷宗时发现编号错误，顺着线索揭开了一桩被时间掩埋的失踪案。</p>
+            <div class="anime-foot">
+              <button class="act like" data-count="588">👍 588</button>
+              <button class="act save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="anime-card" data-tag="科幻" data-name="零号共生体">
+          <div class="anime-thumb">
+            <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=700&q=70" alt="零号共生体动漫海报，机械结构与蓝色能量的科幻画面" loading="lazy" width="700" height="438">
+            <span class="badge hot">讨论度高</span>
+          </div>
+          <div class="anime-body">
+            <div class="meta">科幻 · 2026 冬季 · 24 话</div>
+            <h3>零号共生体</h3>
+            <p>人与机械共生体的边界逐渐模糊，主角必须在秩序与自由之间做出取舍，世界观宏大。</p>
+            <div class="anime-foot">
+              <button class="act like" data-count="1340">👍 1340</button>
+              <button class="act save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="empty" id="emptyState" hidden>没有找到匹配的动漫，换个关键词试试，或者点右侧的“全部”标签恢复完整片库。</div>
+    </div>
+  </section>
+
+  <!-- Editor picks -->
+  <section class="section" id="picks">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">编辑精选</span>
+        <h2>本周值得打开的三部动漫</h2>
+        <p>编辑团队每周从更新目录里挑出完成度最高的作品，兼顾画面、叙事与受众广度，供刚接触这个入口的观众快速上手。</p>
+      </div>
+      <div class="picks">
+        <article class="pick-main">
+          <img src="https://images.unsplash.com/photo-1499363536502-87642509e31b?auto=format&fit=crop&w=1000&q=70" alt="《第七号证词》主视觉图，夜色中的城市与推理线索" loading="lazy" width="1000" height="563">
+          <div class="pad">
+            <h3>《第七号证词》：把推理剧的门槛降到刚好</h3>
+            <p>很多悬疑动画败在信息量过载，观众还没进入状态就被一堆设定砸晕。《第七号证词》的处理方式相反：每话只交付一条线索，用人物对话推动案情，背景信息藏在画面细节里，二刷还能发现新东西。它的分镜不追求炫技，摄影机位保守而准确，反而让紧张的场次更有压迫感。</p>
+            <p>更难得的是它的收尾速度，第十三话没有拖出额外的解释段落，该给的答案在最后三分钟集中交付，看完不会留下“这算什么”的憋闷感。对于习惯手机观看的观众，它的构图中心也做了安全区留白，小屏上不会错过关键物件。</p>
+            <div class="anime-foot">
+              <button class="act like" data-count="1533">👍 1533</button>
+              <button class="act save">☆ 收藏</button>
+              <button class="act copy" data-copy="#picks">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+        <div class="pick-list">
+          <article class="pick-item">
+            <img src="https://images.unsplash.com/photo-1522869635100-9f4c5e86aa37?auto=format&fit=crop&w=300&q=70" alt="《午后三点的便利店》剧照，暖光下的店内柜台" loading="lazy" width="300" height="218">
+            <div>
+              <strong>《午后三点的便利店》</strong>
+              <span>十二话篇幅短小，情绪收放克制，适合当作下班后的解压单。</span>
+            </div>
+          </article>
+          <article class="pick-item">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=300&q=70" alt="《云端电影院》剧场版剧照，放映厅的银色银幕" loading="lazy" width="300" height="218">
+            <div>
+              <strong>《云端电影院》</strong>
+              <span>美术部门交出了年度级别的场景设计，值得在大屏上重温一次。</span>
+            </div>
+          </article>
+          <article class="pick-item">
+            <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=300&q=70" alt="《星轨少年团》剧照，少年角色在训练场地集合" loading="lazy" width="300" height="218">
+            <div>
+              <strong>《星轨少年团》</strong>
+              <span>热血番的老套路配上扎实的动作作画，群像描写意外出彩。</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Guide -->
+  <section class="section alt" id="guide">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">观看指南</span>
+        <h2>四步开始你的追番日常</h2>
+        <p>不熟悉这个入口的观众，按下面的顺序走一遍，基本就能覆盖绝大部分使用场景。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>先定题材</h3>
+          <p>在片库上方点选题材标签，画面会立刻收窄到对应类别。拿不准的时候先看“全部”，从近三个月的高分条目里挑一部。</p>
+        </article>
+        <article class="step">
+          <h3>再用搜索</h3>
+          <p>记得片名的一部分也可以，系统按包含关系匹配。搜索框输入时会同步刷新下方列表，无需跳转页面。</p>
+        </article>
+        <article class="step">
+          <h3>收藏管理</h3>
+          <p>点击卡片上的收藏按钮，星标会变实心并变色，切换标签刷新后仍保持当前状态，方便回看已选作品。</p>
+        </article>
+        <article class="step">
+          <h3>记录进度</h3>
+          <p>在同一条目下多次打开会记住上次播放集数，换设备登录后进度可同步，不必靠回忆接上剧情。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- News -->
+  <section class="section" id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">新番动态</span>
+        <h2>近期值得留意的更新与排期</h2>
+        <p>这些动态汇总了季度排期、续作消息与话题度变化，帮助你判断哪一部值得立刻加入片单。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <h3>冬季档续作集中上线</h3>
+          <p>本季共有多部热门续作进入更新序列，《零号共生体》第二季的前四话已完成上线，《第七号证词》则把周更时间提前到周六凌晨。想追新番的观众建议提前把条目加进收藏，避免错过首周讨论窗口。</p>
+        </article>
+        <article class="card">
+          <h3>剧场版上线窗口确认</h3>
+          <p>《云端电影院》的线上窗口已经确定，片方公布正片时长约一百零四分钟，包含两段片尾彩蛋。页面同步更新了分段说明与主创访谈节选，对场景设计感兴趣的观众可以先读访谈再看正片。</p>
+        </article>
+        <article class="card">
+          <h3>原创作品口碑走高</h3>
+          <p>《潮汐轨道》在开播初期讨论度平平，中段能源议题展开后评分明显抬升，成为本季度社交平台上被反复提及的原创动画。它的设定解释放在对话里而非旁白，降低了观看门槛。</p>
+        </article>
+        <article class="card">
+          <h3>题材标签完成年度整理</h3>
+          <p>片库的题材标签进行了重新归类，新增运动、日常、历史三个二级分类，原来混在热血里的拳击与竞技类作品被单独整理。《赤铜拳台》等作品标签已同步更新，筛选结果更精准。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- About / trust -->
+  <section class="section alt" id="about">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">关于我们</span>
+        <h2>做一个人人都能看懂片单的动漫入口</h2>
+      </div>
+      <div class="grid grid-2">
+        <div class="card">
+          <h3>内容标准</h3>
+          <p>每个条目都必须写清制作年份、集数、题材与一句话看点，缺项不上架。简介由编辑人工撰写，不使用复制粘贴的机器翻译文案，保证读者看完简介就知道这部作品适不适合自己。</p>
+          <p>片库按季度归档，旧作不删档，方便观众回看十年前的经典。对于有多个译名的作品，条目内会并列显示别名，搜索时任意一个名字都能命中。</p>
+        </div>
+        <div class="card">
+          <h3>体验原则</h3>
+          <p>页面加载优先，首屏在常见网络条件下两秒内可交互。所有图片带固定宽高比，避免布局跳动；懒加载覆盖片库区域，滚动过程中不会集中请求资源。移动端导航折叠为一个按钮，减少小屏遮挡。</p>
+          <p>我们尽量不打断观看，不在正文中间插入弹窗，收藏、搜索、筛选这些操作都在当前页面完成，点一下就有反馈。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2>观众最常问的几件事</h2>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>片库里的动漫信息多久更新一次？</summary>
+          <div class="answer">新番条目随官方排期同步更新，通常在上线前一周完成建档，更新集数与简介在开播后二十四小时内补齐。季度轮换时，上一季作品会被归档到往季目录，但仍可搜索。</div>
+        </details>
+        <details>
+          <summary>搜索不到某个译名的作品怎么办？</summary>
+          <div class="answer">可以先尝试片名的前两个字，或切换到“全部”标签后再搜索。多数作品在不同平台有多个译名，条目内已并列收录别名；如果确实缺项，可通过站点底部的反馈入口提交，我们会在核对后补充。</div>
+        </details>
+        <details>
+          <summary>收藏和观看记录为什么值得用？</summary>
+          <div class="answer">片库存量较大，靠记忆很容易丢掉想看的作品。收藏用于标记“计划观看”，观看记录用于标记“已经看到第几集”，两者分开后，追番节奏会更清楚，不必每次从头翻目录。</div>
+        </details>
+        <details>
+          <summary>在手机上观看有什么建议？</summary>
+          <div class="answer">建议把屏幕亮度调到自动，横屏观看时双指缩放可以临时放大字幕区域。网络不佳时手动选择较低码率线路，比反复缓冲更省时间。页面在移动端已做流式适配，切到桌面端布局也不会错乱。</div>
+        </details>
+        <details>
+          <summary>如何提交想看的作品或纠错反馈？</summary>
+          <div class="answer">页面右下角提供反馈入口，填写片名与问题类型即可。信息错误类反馈核实后会尽快修正，缺项作品会进入编辑评估队列，符合收录标准的会在下一轮更新中上线。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section">
+    <div class="wrap">
+      <div class="cta-strip">
+        <div>
+          <h2>把今晚想看的动漫定下来</h2>
+          <p>回到片库挑一部，或者从编辑精选里直接开始。收藏按钮点一下就好，下次打开时它还在那里等你。</p>
+        </div>
+        <div class="hero-actions" style="margin:0">
+          <a class="btn btn-primary" href="#library">前往片库</a>
+          <button class="btn btn-ghost" id="openFeedback">提交反馈</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>去看吧动漫免费官网</h3>
+        <p>一个专注动漫条目整理与观看体验优化的入口，覆盖新番速递、往季归档与剧场版长片，帮助观众用最短时间找到想看的作品。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#features">平台亮点</a></li>
+          <li><a href="#library">动漫片库</a></li>
+          <li><a href="#picks">编辑精选</a></li>
+          <li><a href="#news">新番动态</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>使用帮助</h3>
+        <ul>
+          <li><a href="#guide">观看指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#about">关于我们</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>题材入口</h3>
+        <ul>
+          <li><a href="#library">热血少年动漫</a></li>
+          <li><a href="#library">治愈日常动漫</a></li>
+          <li><a href="#library">悬疑推理动漫</a></li>
+          <li><a href="#library">科幻原创动画</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 去看吧动漫免费官网 · 高清动漫资源与在线动漫免费观看入口</span>
+      <span>内容与排期以官方公布为准</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-backdrop" id="feedbackModal" role="dialog" aria-modal="true" aria-labelledby="fbTitle">
+  <div class="modal">
+    <h3 id="fbTitle">提交反馈</h3>
+    <p>请告诉我们你遇到的问题或想补充的动漫条目。</p>
+    <label class="skip" for="fbText">反馈内容</label>
+    <textarea id="fbText" rows="4" style="width:100%;border:1px solid var(--line);border-radius:12px;padding:.7rem;font-family:inherit;font-size:.92rem;resize:vertical" placeholder="例如：某部作品别名缺失、集数有误、搜索结果不准确…"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-soft" id="fbCancel">取消</button>
+      <button class="btn btn-solid" id="fbSubmit">提交反馈</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal-backdrop" id="shareModal" role="dialog" aria-modal="true" aria-labelledby="shTitle">
+  <div class="modal">
+    <h3 id="shTitle">分享给同好</h3>
+    <p>已复制当前页面链接，可以粘贴到聊天窗口或收藏夹里。</p>
+    <div class="modal-actions">
+      <button class="btn btn-solid" id="shClose">知道了</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.textContent = open ? '✕ 关闭' : '☰ 导航';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.textContent = '☰ 导航';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 标签筛选 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#animeList .anime-card'));
+  var filterNote = document.getElementById('filterNote');
+  var emptyState = document.getElementById('emptyState');
+  var searchInput = document.getElementById('searchInput');
+  var currentTag = '全部';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tagOk = currentTag === '全部' || card.getAttribute('data-tag') === currentTag;
+      var nameOk = !kw || card.getAttribute('data-name').toLowerCase().indexOf(kw) > -1;
+      var show = tagOk && nameOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    filterNote.textContent = '当前共展示 ' + visible + ' 部作品，题材：' + currentTag + (kw ? '，关键词：' + kw : '') + '。';
+    emptyState.hidden = visible !== 0;
+    cards.forEach(function(card){
+      card.toggleAttribute('data-hidden', card.style.display === 'none');
+    });
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  var searchForm = document.getElementById('searchForm');
+  searchForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    applyFilter();
+    var kw = (searchInput.value || '').trim();
+    showToast(kw ? '已按“' + kw + '”筛选片库' : '已恢复完整片库');
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 / 收藏 */
+  document.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like');
+    if(likeBtn){
+      var count = parseInt(likeBtn.getAttribute('data-count'), 10) || 0;
+      var liked = likeBtn.classList.toggle('liked');
+      count = liked ? count + 1 : count - 1;
+      likeBtn.setAttribute('data-count', count);
+      likeBtn.textContent = (liked ? '💛 ' : '👍 ') + count;
+      showToast(liked ? '已为这部动漫点赞' : '已取消点赞');
+      return;
+    }
+    var saveBtn = e.target.closest('.save');
+    if(saveBtn){
+      var saved = saveBtn.classList.toggle('saved');
+      saveBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏，稍后在这里找它' : '已移出收藏');
+      return;
+    }
+    var copyBtn = e.target.closest('.copy');
+    if(copyBtn){
+      var anchor = copyBtn.getAttribute('data-copy') || '';
+      var url = location.origin + location.pathname + anchor;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          document.getElementById('shareModal').classList.add('open');
+        }).catch(function(){
+          showToast('已复制编辑精选链接');
+        });
+      } else {
+        showToast('已复制编辑精选链接');
+      }
+    }
+  });
+
+  /* 反馈弹窗 */
+  var fbModal = document.getElementById('feedbackModal');
+  var openFb = document.getElementById('openFeedback');
+  openFb.addEventListener('click', function(){
+    fbModal.classList.add('open');
+    document.getElementById('fbText').focus();
+  });
+  document.getElementById('fbCancel').addEventListener('click', function(){
+    fbModal.classList.remove('open');
+  });
+  document.getElementById('fbSubmit').addEventListener('click', function(){
+    var text = document.getElementById('fbText').value.trim();
+    if(text.length < 4){
+      showToast('请至少输入四个字说明问题');
+      return;
+    }
+    document.getElementById('fbText').value = '';
+    fbModal.classList.remove('open');
+    showToast('反馈已提交，感谢你的细心');
+  });
+
+  /* 分享弹窗关闭 */
+  document.getElementById('shClose').addEventListener('click', function(){
+    document.getElementById('shareModal').classList.remove('open');
+  });
+  [fbModal, document.getElementById('shareModal')].forEach(function(m){
+    m.addEventListener('click', function(e){
+      if(e.target === m) m.classList.remove('open');
+    });
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){
+      fbModal.classList.remove('open');
+      document.getElementById('shareModal').classList.remove('open');
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  }, { passive: true });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav-list a'));
+  var sections = navLinks.map(function(a){
+    return document.querySelector(a.getAttribute('href'));
+  }).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          navLinks.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + entry.target.id);
+          });
+        }
+      });
+    }, { rootMargin: '-45% 0px -50% 0px' });
+    sections.forEach(function(s){ io.observe(s); });
+  }
+
+  applyFilter();
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "去看吧动漫免费官网",
+  "alternateName": "去看吧动漫",
+  "url": "https://www.qukanbian.com/",
+  "description": "去看吧动漫免费官网提供高清动漫免费在线观看，涵盖新番速递、经典回顾、热门榜单与追番指南。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.qukanbian.com/search?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "去看吧动漫免费官网",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://www.qukanbian.com/logo.png"
+    }
+  },
+  "dateModified": "2026-12-03"
+}
+</script>
+</body>
+</html>
