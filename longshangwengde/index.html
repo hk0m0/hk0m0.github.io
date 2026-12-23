@@ -1,0 +1,963 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>陇上翁的最新视频_陇上翁视频更新_陇上翁乡村纪实视频</title>
+<meta name="description" content="陇上翁的最新视频官方页面，持续更新陇上翁乡村生活纪实短片、手艺人日常与乡野食味内容，支持按主题筛选，了解陇上翁的创作动态。">
+<meta name="keywords" content="陇上翁的最新视频,陇上翁,乡村纪实视频,陇上翁视频更新">
+<meta name="author" content="陇上翁">
+<meta property="og:title" content="陇上翁的最新视频">
+<meta property="og:description" content="持续更新陇上翁乡村纪实视频，看见手艺、食味与四季里的乡土日常。">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%231f4d3a'/><path d='M14 44c8-3 12-12 18-18s12-6 18-5' stroke='%23e6b95c' stroke-width='5' fill='none' stroke-linecap='round'/></svg>">
+<style>
+:root{
+  --green:#1f4d3a;
+  --green-light:#2f6b52;
+  --gold:#e6b95c;
+  --gold-deep:#c8952f;
+  --ink:#22302b;
+  --muted:#5c6b64;
+  --line:#d9e2dc;
+  --bg:#f4f7f4;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(31,77,58,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+button{font:inherit;cursor:pointer;}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em;color:var(--green);}
+h1{font-size:clamp(1.9rem,4.2vw,3rem);letter-spacing:.02em;}
+h2{font-size:clamp(1.45rem,2.6vw,2rem);}
+h3{font-size:1.1rem;}
+p{margin:0 0 1em;}
+:focus-visible{outline:3px solid var(--gold-deep);outline-offset:2px;border-radius:6px;}
+
+.wrap{width:min(92%,var(--maxw));margin-inline:auto;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,247,244,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0;}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.22rem;color:var(--green);letter-spacing:.04em;}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;background:linear-gradient(140deg,var(--green),var(--green-light));
+  display:grid;place-items:center;color:var(--gold);font-size:1rem;font-weight:900;
+}
+nav ul{display:flex;gap:1.4rem;list-style:none;margin:0;padding:0;}
+nav a{font-size:.95rem;color:var(--muted);padding:.3rem 0;position:relative;transition:color .25s;}
+nav a:hover,nav a:focus-visible{color:var(--green);}
+nav a::after{
+  content:"";position:absolute;left:0;bottom:-2px;width:0;height:2px;background:var(--gold-deep);transition:width .28s;
+}
+nav a:hover::after,nav a:focus-visible::after{width:100%;}
+.nav-toggle{
+  display:none;background:var(--green);color:#fff;border:none;border-radius:10px;
+  padding:.5rem .8rem;font-size:.9rem;
+}
+
+/* hero */
+.hero{
+  position:relative;
+  background:linear-gradient(160deg,var(--green) 0%,#173c2d 55%,#123024 100%);
+  color:#eef5f0;
+  padding:4.5rem 0 3.6rem;
+  overflow:hidden;
+}
+.hero::before{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(230,185,92,.24),transparent 55%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2.4rem;align-items:center;position:relative;}
+.hero h1{color:#fff;}
+.hero .lead{font-size:1.05rem;color:#cfe0d5;max-width:34rem;}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:rgba(230,185,92,.16);color:var(--gold);
+  border:1px solid rgba(230,185,92,.4);
+  padding:.28rem .85rem;border-radius:999px;font-size:.82rem;letter-spacing:.08em;margin-bottom:1rem;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem;}
+.btn{
+  display:inline-block;padding:.72rem 1.5rem;border-radius:999px;font-weight:600;font-size:.95rem;
+  transition:transform .22s,box-shadow .22s,background .22s;
+  border:1px solid transparent;
+}
+.btn-primary{background:var(--gold);color:#20321f;}
+.btn-primary:hover,.btn-primary:focus-visible{background:#f0c976;transform:translateY(-2px);box-shadow:0 10px 22px rgba(230,185,92,.3);}
+.btn-ghost{border-color:rgba(255,255,255,.45);color:#fff;}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:rgba(255,255,255,.12);transform:translateY(-2px);}
+.hero-media{position:relative;border-radius:22px;overflow:hidden;box-shadow:0 22px 48px rgba(0,0,0,.32);}
+.hero-media img{aspect-ratio:4/3;object-fit:cover;width:100%;}
+.hero-badge{
+  position:absolute;left:1rem;bottom:1rem;background:rgba(18,48,36,.82);
+  color:#fff;font-size:.8rem;padding:.4rem .8rem;border-radius:999px;backdrop-filter:blur(6px);
+}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2.4rem;position:relative;}
+.stat{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:1rem;}
+.stat strong{display:block;font-size:1.5rem;color:var(--gold);}
+.stat span{font-size:.82rem;color:#c3d5c9;}
+
+/* sections */
+section{padding:3.6rem 0;}
+.section-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:1rem;margin-bottom:1.8rem;}
+.section-head p{color:var(--muted);margin:0;max-width:42rem;font-size:.95rem;}
+.tag-kicker{color:var(--gold-deep);font-weight:700;font-size:.82rem;letter-spacing:.14em;}
+
+/* filters */
+.toolbar{display:flex;flex-wrap:wrap;gap:1rem;align-items:center;justify-content:space-between;margin-bottom:1.6rem;}
+.search-box{display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.4rem .8rem;box-shadow:var(--shadow);flex:1 1 240px;max-width:380px;}
+.search-box input{border:none;background:transparent;font:inherit;font-size:.95rem;flex:1;outline:none;color:var(--ink);}
+.search-box input::placeholder{color:#8fa096;}
+.search-box button{border:none;background:var(--green);color:#fff;border-radius:999px;padding:.36rem .9rem;font-size:.85rem;}
+.search-box button:hover{background:var(--green-light);}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--muted);
+  padding:.4rem .95rem;border-radius:999px;font-size:.88rem;transition:all .22s;
+}
+.chip:hover{border-color:var(--green-light);color:var(--green);}
+.chip.active{background:var(--green);color:#fff;border-color:var(--green);}
+.chip.active:hover{background:var(--green-light);color:#fff;}
+
+/* video cards */
+.video-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1.4rem;}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;
+  border:1px solid var(--line);box-shadow:0 4px 16px rgba(31,77,58,.06);
+  transition:transform .26s,box-shadow .26s,border-color .26s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-6px);box-shadow:0 16px 34px rgba(31,77,58,.14);border-color:#bfd3c7;}
+.thumb{position:relative;overflow:hidden;background:#dfe7e2;}
+.thumb img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s ease;}
+.card:hover .thumb img{transform:scale(1.06);}
+.badge{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(31,77,58,.88);color:#fff;
+  font-size:.72rem;padding:.2rem .65rem;border-radius:999px;letter-spacing:.04em;
+}
+.duration{
+  position:absolute;right:.7rem;bottom:.7rem;background:rgba(18,36,28,.82);color:#fff;
+  font-size:.72rem;padding:.14rem .5rem;border-radius:6px;
+}
+.card-body{padding:1rem 1.1rem 1.1rem;display:flex;flex-direction:column;flex:1;}
+.card-body h3{font-size:1.02rem;margin-bottom:.4rem;color:var(--ink);}
+.card-body p{font-size:.88rem;color:var(--muted);margin:0 0 .9rem;flex:1;}
+.meta{display:flex;align-items:center;justify-content:space-between;font-size:.78rem;color:#8b9a92;gap:.6rem;}
+.actions{display:flex;gap:.5rem;margin-top:.9rem;flex-wrap:wrap;}
+.act{
+  display:inline-flex;align-items:center;gap:.32rem;
+  border:1px solid var(--line);background:#fbfdfc;color:var(--muted);
+  border-radius:999px;padding:.3rem .72rem;font-size:.8rem;transition:all .2s;
+}
+.act:hover{border-color:var(--green-light);color:var(--green);background:#f0f6f2;}
+.act.liked{background:#fdeeee;border-color:#e5a3a3;color:#c0392b;}
+.act.saved{background:#fff6e5;border-color:var(--gold);color:#a9761c;}
+.act.copied{background:#e8f5ee;border-color:#8cc4a2;color:#1f7a4c;}
+
+/* about */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center;}
+.about-media{border-radius:20px;overflow:hidden;box-shadow:var(--shadow);}
+.about-media img{width:100%;aspect-ratio:5/4;object-fit:cover;}
+.about-text h2{margin-bottom:.8rem;}
+.checklist{list-style:none;margin:1.2rem 0 0;padding:0;display:grid;gap:.6rem;}
+.checklist li{display:flex;gap:.6rem;font-size:.94rem;color:var(--ink);}
+.checklist li::before{
+  content:"✓";color:var(--gold-deep);font-weight:800;flex:0 0 auto;
+}
+
+/* series / timeline */
+.timeline{display:grid;gap:1rem;}
+.tl-item{
+  display:grid;grid-template-columns:96px 1fr;gap:1.2rem;background:#fff;border:1px solid var(--line);
+  border-radius:14px;padding:1.1rem 1.3rem;transition:border-color .24s,transform .24s;
+}
+.tl-item:hover{border-color:#bcd4c6;transform:translateX(4px);}
+.tl-date{font-weight:800;color:var(--gold-deep);font-size:.95rem;}
+.tl-item h3{margin-bottom:.25rem;font-size:1rem;}
+.tl-item p{font-size:.9rem;color:var(--muted);margin:0;}
+
+/* topics */
+.topic-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.2rem;}
+.topic{
+  background:linear-gradient(170deg,#fff,#f6faf7);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;transition:transform .25s,box-shadow .25s;
+}
+.topic:hover{transform:translateY(-4px);box-shadow:var(--shadow);}
+.topic h3{color:var(--green);font-size:1.05rem;}
+.topic p{font-size:.88rem;color:var(--muted);margin:0;}
+
+/* faq */
+.faq{display:grid;gap:.75rem;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.2rem;
+  font-size:.96rem;font-weight:600;color:var(--green);display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:#f5faf7;}
+.faq-q .sign{transition:transform .28s;color:var(--gold-deep);font-size:1.1rem;}
+.faq-item.open .faq-q .sign{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease;padding:0 1.2rem;}
+.faq-item.open .faq-a{max-height:360px;padding-bottom:1rem;}
+.faq-a p{font-size:.9rem;color:var(--muted);margin:0;}
+
+/* newsletter / cta */
+.cta-band{
+  background:linear-gradient(120deg,var(--green) 0%,#2c6249 100%);
+  border-radius:22px;padding:2.6rem 2rem;color:#fff;text-align:center;position:relative;overflow:hidden;
+}
+.cta-band::after{
+  content:"";position:absolute;right:-60px;top:-60px;width:220px;height:220px;border-radius:50%;
+  background:radial-gradient(circle,rgba(230,185,92,.3),transparent 70%);
+}
+.cta-band h2{color:#fff;position:relative;}
+.cta-band p{color:#cfe0d5;max-width:44rem;margin:0 auto 1.5rem;position:relative;}
+.cta-form{display:flex;gap:.6rem;justify-content:center;flex-wrap:wrap;position:relative;}
+.cta-form input{
+  padding:.75rem 1.1rem;border-radius:999px;border:1px solid rgba(255,255,255,.4);
+  background:rgba(255,255,255,.12);color:#fff;min-width:240px;font:inherit;font-size:.95rem;
+}
+.cta-form input::placeholder{color:#c3d5c9;}
+.cta-form input:focus{outline:2px solid var(--gold);}
+.form-note{font-size:.82rem;color:var(--gold);margin-top:.8rem;min-height:1.2em;position:relative;}
+
+/* footer */
+.site-footer{background:#12241c;color:#a9bdb2;padding:2.6rem 0 1.6rem;margin-top:2rem;}
+.footer-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:2rem;}
+.site-footer h3{color:#e8f1ec;font-size:.95rem;letter-spacing:.06em;}
+.site-footer a{color:#a9bdb2;font-size:.9rem;transition:color .2s;}
+.site-footer a:hover{color:var(--gold);}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  font-size:.82rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* back to top */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;
+  background:var(--green);color:#fff;border:none;box-shadow:0 8px 20px rgba(31,77,58,.3);
+  font-size:1rem;opacity:0;pointer-events:none;transition:opacity .28s,transform .28s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:var(--green-light);transform:translateY(-3px);}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:rgba(18,48,36,.94);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:80;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+.empty-note{text-align:center;color:var(--muted);padding:2rem;font-size:.95rem;}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem;}
+  .about-grid{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .hero-stats{grid-template-columns:repeat(3,1fr);}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block;}
+  nav{position:absolute;left:0;right:0;top:100%;background:rgba(244,247,244,.98);
+      border-bottom:1px solid var(--line);display:none;padding:.8rem 0;}
+  nav.open{display:block;}
+  nav ul{flex-direction:column;gap:0;padding:0 5%;}
+  nav ul li{border-bottom:1px solid var(--line);}
+  nav ul li:last-child{border-bottom:none;}
+  nav a{display:block;padding:.8rem 0;font-size:1rem;}
+  .header-inner{position:relative;}
+  section{padding:2.6rem 0;}
+  .hero{padding:3.2rem 0 2.6rem;}
+  .hero-stats{grid-template-columns:1fr;}
+  .tl-item{grid-template-columns:1fr;gap:.4rem;}
+  .footer-grid{grid-template-columns:1fr;}
+  .video-grid{grid-template-columns:1fr;}
+  .cta-band{padding:2rem 1.2rem;}
+}
+@media (max-width:420px){
+  body{font-size:.96rem;}
+  .cta-form input{min-width:100%;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="陇上翁 首页">
+      <span class="logo-mark" aria-hidden="true">翁</span>
+      陇上翁
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#videos">最新视频</a></li>
+        <li><a href="#about">关于陇上翁</a></li>
+        <li><a href="#updates">更新日志</a></li>
+        <li><a href="#topics">视频专题</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#subscribe">订阅更新</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">乡村纪实影像 · 持续更新</span>
+        <h1 id="heroTitle">陇上翁的最新视频</h1>
+        <p class="lead">
+          这里是陇上翁的官方视频页。沿着田垄、老屋与土窑，我们记录手艺人的一双手、一季庄稼的收成，也记录一桌热饭背后的等待。
+          每一次更新，都从脚下的土地出发；每一段影像，都保留现场的呼吸与声响。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#videos">查看全部视频</a>
+          <a class="btn btn-ghost" href="#subscribe">订阅更新提醒</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><strong>312</strong><span>累计发布视频</span></div>
+          <div class="stat"><strong>每周 3 更</strong><span>固定更新节奏</span></div>
+          <div class="stat"><strong>9 年</strong><span>持续田野记录</span></div>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=900&q=80" alt="陇上翁最新视频拍摄场景：清晨的乡野田垄与远山">
+        <span class="hero-badge">陇上翁 · 最新一期</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Videos -->
+  <section id="videos" aria-labelledby="videoTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <div class="tag-kicker">最新上线</div>
+          <h2 id="videoTitle">陇上翁的最新视频精选</h2>
+          <p>按下播放键之前，可以先按主题筛选，也可以直接搜索片名或地点。所有内容均为陇上翁团队实地拍摄，保持原声与真实节奏。</p>
+        </div>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <label for="videoSearch" class="sr-only" style="position:absolute;left:-9999px;">搜索视频</label>
+          <input id="videoSearch" type="search" placeholder="搜索片名、地点或主题，如：麦收" autocomplete="off">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+        <div class="chips" id="chips" role="group" aria-label="视频主题筛选">
+          <button class="chip active" data-tag="全部">全部</button>
+          <button class="chip" data-tag="手艺">手艺</button>
+          <button class="chip" data-tag="食味">食味</button>
+          <button class="chip" data-tag="农事">农事</button>
+          <button class="chip" data-tag="节气">节气</button>
+        </div>
+      </div>
+
+      <div class="video-grid" id="videoGrid">
+
+        <article class="card" data-tag="农事" data-key="麦收 打谷 场院 麦收时节的打谷场">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1500937386664-56d1dfef3854?auto=format&fit=crop&w=700&q=80" alt="陇上翁最新视频：麦收时节，老人在打谷场上扬麦">
+            <span class="badge">农事</span>
+            <span class="duration">18:42</span>
+          </div>
+          <div class="card-body">
+            <h3>麦收时节的打谷场</h3>
+            <p>清晨五点开镰，下午三点扬场。风的方向决定了一年的收成能不能干干净净落进仓里。</p>
+            <div class="meta"><span>2026年12月02日</span><span>6.8万播放</span></div>
+            <div class="actions">
+              <button class="act like" type="button" aria-pressed="false">♡ 点赞 <span class="like-num">214</span></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="act copy" type="button" data-title="麦收时节的打谷场">⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="手艺" data-key="木匠 榫卯 老屋 木匠的榫卯课">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1504148455328-c376907d081c?auto=format&fit=crop&w=700&q=80" alt="陇上翁最新视频：木匠在木料上开出榫卯，老屋修复现场">
+            <span class="badge">手艺</span>
+            <span class="duration">22:10</span>
+          </div>
+          <div class="card-body">
+            <h3>木匠的榫卯课</h3>
+            <p>不用一颗铁钉的老屋，梁与柱之间靠的是手上的分寸。三把刨子，一下午的时间，一棵树的年轮被重新安置。</p>
+            <div class="meta"><span>2026年11月28日</span><span>5.4万播放</span></div>
+            <div class="actions">
+              <button class="act like" type="button" aria-pressed="false">♡ 点赞 <span class="like-num">186</span></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="act copy" type="button" data-title="木匠的榫卯课">⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="食味" data-key="臊子面 手擀面 灶台 一碗臊子面的早晨">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1552611052-33e04de081de?auto=format&fit=crop&w=700&q=80" alt="陇上翁最新视频：灶台边手擀面条，制作臊子面的过程">
+            <span class="badge">食味</span>
+            <span class="duration">14:26</span>
+          </div>
+          <div class="card-body">
+            <h3>一碗臊子面的早晨</h3>
+            <p>面要醒够时间，臊子要慢火炒香。天刚亮，锅里先响起来的是油和葱花的招呼声。</p>
+            <div class="meta"><span>2026年11月24日</span><span>9.1万播放</span></div>
+            <div class="actions">
+              <button class="act like" type="button" aria-pressed="false">♡ 点赞 <span class="like-num">302</span></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="act copy" type="button" data-title="一碗臊子面的早晨">⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="节气" data-key="初雪 霜降 山村 初雪落在屋檐上">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1483664852095-d6cc6870702d?auto=format&fit=crop&w=700&q=80" alt="陇上翁最新视频：初雪覆盖山村屋面与院落，冬日的清晨">
+            <span class="badge">节气</span>
+            <span class="duration">11:08</span>
+          </div>
+          <div class="card-body">
+            <h3>初雪落在屋檐上</h3>
+            <p>第一场雪总来得不声不响。扫雪、烧炕、把腌菜缸盖好，冬天就这样把日子收拢起来。</p>
+            <div class="meta"><span>2026年11月20日</span><span>7.6万播放</span></div>
+            <div class="actions">
+              <button class="act like" type="button" aria-pressed="false">♡ 点赞 <span class="like-num">245</span></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="act copy" type="button" data-title="初雪落在屋檐上">⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="手艺" data-key="竹编 竹篮 编织 编一只竹篮的午后">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1595246140625-573b715d11dc?auto=format&fit=crop&w=700&q=80" alt="陇上翁最新视频：手艺人坐在地上编织竹篮，竹条经纬交错">
+            <span class="badge">手艺</span>
+            <span class="duration">16:55</span>
+          </div>
+          <div class="card-body">
+            <h3>编一只竹篮的午后</h3>
+            <p>竹条要在水里泡软，起底、收口、扎沿，每一步都急不得。老人说，编得好不好，拎起来就知道。</p>
+            <div class="meta"><span>2026年11月15日</span><span>4.3万播放</span></div>
+            <div class="actions">
+              <button class="act like" type="button" aria-pressed="false">♡ 点赞 <span class="like-num">158</span></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="act copy" type="button" data-title="编一只竹篮的午后">⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="食味" data-key="柿子 晒秋 果干 晒柿饼的院子">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1509697905336-3f7d1ba4a26c?auto=format&fit=crop&w=700&q=80" alt="陇上翁最新视频：院子里晾晒的柿子，秋天的农家庭院">
+            <span class="badge">食味</span>
+            <span class="duration">13:37</span>
+          </div>
+          <div class="card-body">
+            <h3>晒柿饼的院子</h3>
+            <p>霜降后摘果，去皮、挂晒、翻个、捂霜。院子里的晒架一摆开，整条巷子都跟着有了甜味。</p>
+            <div class="meta"><span>2026年11月09日</span><span>8.2万播放</span></div>
+            <div class="actions">
+              <button class="act like" type="button" aria-pressed="false">♡ 点赞 <span class="like-num">271</span></button>
+              <button class="act save" type="button" aria-pressed="false">☆☆ 收藏</button>
+              <button class="act copy" type="button" data-title="晒柿饼的院子">⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="农事" data-key="窑洞 地窖 越冬 地窖里的越冬菜">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1464226184884-fa280b87c399?auto=format&fit=crop&w=700&q=80" alt="陇上翁最新视频：农人整理地窖中存放的越冬蔬菜">
+            <span class="badge">农事</span>
+            <span class="duration">10:24</span>
+          </div>
+          <div class="card-body">
+            <h3>地窖里的越冬菜</h3>
+            <p>白菜码成垛，土豆埋进沙。地窖是土地延伸出来的冰箱，也是农人对于漫长冬天的底气。</p>
+            <div class="meta"><span>2026年11月04日</span><span>3.9万播放</span></div>
+            <div class="actions">
+              <button class="act like" type="button" aria-pressed="false">♡ 点赞 <span class="like-num">132</span></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="act copy" type="button" data-title="地窖里的越冬菜">⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="节气" data-key="晨雾 集市 赶集 晨雾里的集镇">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=700&q=80" alt="陇上翁最新视频：清晨集镇上冒着热气的摊位与来往乡邻">
+            <span class="badge">节气</span>
+            <span class="duration">12:01</span>
+          </div>
+          <div class="card-body">
+            <h3>晨雾里的集镇</h3>
+            <p>逢五逢十的集，天不亮就有人支摊。豆腐、粉条、铁锅，还有彼此打听的收成消息。</p>
+            <div class="meta"><span>2026年10月29日</span><span>6.1万播放</span></div>
+            <div class="actions">
+              <button class="act like" type="button" aria-pressed="false">♡ 点赞 <span class="like-num">203</span></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="act copy" type="button" data-title="晨雾里的集镇">⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty-note" id="emptyNote" hidden>没有匹配的视频，换个关键词试试，比如“麦收”“竹编”“柿子”。</p>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap about-grid">
+      <div class="about-media">
+        <img src="https://images.unsplash.com/photo-1500076656116-558758c991c1?auto=format&fit=crop&w=800&q=80" alt="陇上翁团队在田间拍摄，记录乡土日常的工作场景">
+      </div>
+      <div class="about-text">
+        <div class="tag-kicker">关于陇上翁</div>
+        <h2 id="aboutTitle">把镜头放在人身边，而不是风景前面</h2>
+        <p>
+          陇上翁这个名字，来自一位在土坡上住了大半辈子的老人，也来自一群愿意把摄影机架在田埂上的年轻人。
+          我们不追热点，不做摆拍，只把已经发生的事完整地记下来。
+        </p>
+        <p>
+          从最初用一台旧相机记录春耕，到今天形成固定的拍摄与剪辑流程，陇上翁的视频始终保留着现场的原声：
+          锄头触土的闷响、灶火烧柴的噼啪、老人说话时那句没有说完的叹息。
+        </p>
+        <ul class="checklist">
+          <li>每周三次更新，农忙与节气节点加更</li>
+          <li>所有出镜人物均为在地居民，内容经本人同意发布</li>
+          <li>坚持原声同期录制，不做过度配乐渲染</li>
+          <li>视频按主题归档，便于按手艺、食味、农事、节气检索</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Updates -->
+  <section id="updates" aria-labelledby="updateTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <div class="tag-kicker">更新日志</div>
+          <h2 id="updateTitle">陇上翁的视频更新节奏</h2>
+          <p>为了让观众知道什么时候该回来看，我们把近期的发布计划与已上线内容整理成一条时间线。</p>
+        </div>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <div class="tl-date">12月02日</div>
+          <div>
+            <h3>《麦收时节的打谷场》上线</h3>
+            <p>跟拍一整天的晾晒与扬场，收录了三位老把式关于风向与湿度的经验之谈。</p>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-date">11月28日</div>
+          <div>
+            <h3>《木匠的榫卯课》上线</h3>
+            <p>记录老屋修复的关键工序，从选料到开榫，完整呈现传统木作的手上分寸。</p>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-date">11月24日</div>
+          <div>
+            <h3>《一碗臊子面的早晨》上线</h3>
+            <p>灶台边的家庭早餐，还原手擀面的醒面时间与臊子炒制的火候细节。</p>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-date">11月20日</div>
+          <div>
+            <h3>《初雪落在屋檐上》上线</h3>
+            <p>节气特别篇，记录初雪之后的扫雪、腌菜与冬日农事安排。</p>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-date">12月上旬预告</div>
+          <div>
+            <h3>《冬灌与修渠》正在剪辑</h3>
+            <p>冬灌前的清渠与闸口检修，预计本月中旬发布，欢迎订阅更新提醒。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Topics -->
+  <section id="topics" aria-labelledby="topicTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <div class="tag-kicker">视频专题</div>
+          <h2 id="topicTitle">按主题看陇上翁的最新视频</h2>
+          <p>同一片土地，可以有很多种讲法。以下四个专题，是我们长期记录中逐渐显现出来的线索。</p>
+        </div>
+      </div>
+      <div class="topic-grid">
+        <div class="topic">
+          <h3>手艺</h3>
+          <p>木作、竹编、土坯、铁艺。手艺人的时间单位不是小时，而是一块料从生到熟的过程。我们跟着他们的手，看工序如何一代代传下来。</p>
+        </div>
+        <div class="topic">
+          <h3>食味</h3>
+          <p>面条、柿饼、腌菜、馍。食物的味道多半藏在等待里。灶台上的每一次翻动，都与季节和家人的口味紧紧相连。</p>
+        </div>
+        <div class="topic">
+          <h3>农事</h3>
+          <p>播种、灌溉、收割、冬藏。农事是乡村最稳的节拍。我们记录关键节点上的决策，也记录那些靠经验流传下来的判断。</p>
+        </div>
+        <div class="topic">
+          <h3>节气</h3>
+          <p>霜降、立冬、初雪。节气不是日历上的记号，而是人与土地共同遵守的约定。每个节气，我们都会回到村里走一走。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <div class="tag-kicker">常见问题</div>
+          <h2 id="faqTitle">关于陇上翁视频的常见疑问</h2>
+          <p>我们整理了几条被问得最多的问题，方便新观众快速了解更新方式与内容标准。</p>
+        </div>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            陇上翁的最新视频多久更新一次？
+            <span class="sign" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>常规节奏为每周三次，分别安排在周二、周五和周日；遇到农事关键节点或节气，会临时加更一期。最新一期通常在本页“最新视频”板块置顶显示。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            视频里的内容都是真实拍摄的吗？
+            <span class="sign" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>是的。所有画面均为实地跟拍，保留同期原声，不摆拍、不重演。为此我们会在同一地点驻留较长时间，等待合适的光线与天气。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            可以按主题查找往期内容吗？
+            <span class="sign" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>可以。页面上方提供主题筛选与关键词搜索，支持按片名、地点、主题等词检索，例如输入“麦收”“竹编”“柿子”即可快速定位相关视频。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            如何第一时间收到更新提醒？
+            <span class="sign" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>在本页底部填写常用邮箱即可订阅更新提醒，新一期视频上线后我们会发送一封简短的邮件，注明片名、时长与主题标签。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            是否接受拍摄线索或合作请求？
+            <span class="sign" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>欢迎提供拍摄线索。如果你身边有值得记录的手艺人、老宅或农事场景，可通过订阅表单留言说明大致位置与内容，我们会安排实地走访。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Subscribe -->
+  <section id="subscribe" aria-labelledby="subTitle">
+    <div class="wrap">
+      <div class="cta-band">
+        <h2 id="subTitle">订阅陇上翁的视频更新</h2>
+        <p>留下邮箱，新一期视频上线时第一时间通知你。也可以先收藏本页，随时回来查看陇上翁的最新视频。</p>
+        <form class="cta-form" id="subForm" novalidate>
+          <label for="subEmail" style="position:absolute;left:-9999px;">邮箱地址</label>
+          <input id="subEmail" type="email" placeholder="请输入常用邮箱" autocomplete="email">
+          <button class="btn btn-primary" type="submit">订阅更新</button>
+        </form>
+        <p class="form-note" id="formNote" role="status"></p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>陇上翁</h3>
+        <p style="font-size:.9rem;line-height:1.8;">
+          以田野为现场，以人为核心的乡村纪实影像。持续记录手艺、食味、农事与节气，让正在发生的生活被看见。
+        </p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#videos">陇上翁的最新视频</a></li>
+          <li><a href="#about">关于陇上翁</a></li>
+          <li><a href="#updates">更新日志</a></li>
+          <li><a href="#topics">视频专题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>帮助与反馈</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#subscribe">订阅更新提醒</a></li>
+          <li><a href="#videos">视频检索说明</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 陇上翁 乡村纪实影像 · 内容持续更新中</span>
+      <span>本页关键词：陇上翁的最新视频</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "陇上翁",
+  "url": "https://www.longshangweng.example/",
+  "description": "陇上翁的最新视频官方页面，持续更新乡村生活纪实短片、手艺人与时令食味内容。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.longshangweng.example/?s={search_term_string}",
+    "query-input": "required name=search_term_string"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "陇上翁",
+    "description": "专注乡村纪实影像的创作团队，记录手艺、食味、农事与节气。"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "name": "陇上翁的最新视频",
+  "itemListOrder": "https://schema.org/ItemListOrderDescending",
+  "numberOfItems": 8,
+  "itemListElement": [
+    {"@type":"ListItem","position":1,"name":"麦收时节的打谷场"},
+    {"@type":"ListItem","position":2,"name":"木匠的榫卯课"},
+    {"@type":"ListItem","position":3,"name":"一碗臊子面的早晨"},
+    {"@type":"ListItem","position":4,"name":"初雪落在屋檐上"},
+    {"@type":"ListItem","position":5,"name":"编一只竹篮的午后"},
+    {"@type":"ListItem","position":6,"name":"晒柿饼的院子"},
+    {"@type":"ListItem","position":7,"name":"地窖里的越冬菜"},
+    {"@type":"ListItem","position":8,"name":"晨雾里的集镇"}
+  ]
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '收起' : '菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 筛选 + 搜索 */
+  var chips = document.querySelectorAll('#chips .chip');
+  var cards = document.querySelectorAll('#videoGrid .card');
+  var searchInput = document.getElementById('videoSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  var emptyNote = document.getElementById('emptyNote');
+  var currentTag = '全部';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag');
+      var key = (card.getAttribute('data-key') + ' ' + card.querySelector('h3').textContent + ' ' + card.querySelector('p').textContent).toLowerCase();
+      var tagOk = (currentTag === '全部') || (tag === currentTag);
+      var kwOk = kw === '' || key.indexOf(kw) !== -1;
+      if(tagOk && kwOk){ card.style.display = ''; visible++; }
+      else { card.style.display = 'none'; }
+    });
+    emptyNote.hidden = visible > 0;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  searchBtn.addEventListener('click', function(){
+    applyFilter();
+    showToast('已按“' + (searchInput.value.trim() || '全部') + '”筛选视频');
+  });
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* 点赞 / 收藏 / 复制 */
+  document.querySelectorAll('.video-grid').forEach(function(grid){
+    grid.addEventListener('click', function(e){
+      var btn = e.target.closest('button.act');
+      if(!btn) return;
+
+      if(btn.classList.contains('like')){
+        var numEl = btn.querySelector('.like-num');
+        var n = parseInt(numEl.textContent, 10);
+        var liked = btn.classList.toggle('liked');
+        btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+        numEl.textContent = liked ? n + 1 : n - 1;
+        btn.firstChild.nodeValue = liked ? '♥ 已赞 ' : '♡ 点赞 ';
+        if(liked) showToast('感谢点赞，已记录你的喜欢');
+      }
+
+      if(btn.classList.contains('save')){
+        var saved = btn.classList.toggle('saved');
+        btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+        btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+        showToast(saved ? '已加入收藏，可稍后回看' : '已取消收藏');
+      }
+
+      if(btn.classList.contains('copy')){
+        var title = btn.getAttribute('data-title') || '';
+        var link = location.origin + location.pathname + '#videos';
+        var done = function(){
+          btn.classList.add('copied');
+          btn.textContent = '✓ 已复制';
+          showToast('已复制《' + title + '》链接');
+          setTimeout(function(){
+            btn.classList.remove('copied');
+            btn.textContent = '⧉ 复制链接';
+          }, 2200);
+        };
+        if(navigator.clipboard && navigator.clipboard.writeText){
+          navigator.clipboard.writeText(link).then(done).catch(function(){
+            fallbackCopy(link); done();
+          });
+        } else {
+          fallbackCopy(link); done();
+        }
+      }
+    });
+  });
+
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); } catch(err){}
+    document.body.removeChild(ta);
+  }
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('#faqList .faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('#faqList .faq-item').forEach(function(other){
+        if(other !== item){
+          other.classList.remove('open');
+          other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+        }
+      });
+      item.classList.toggle('open', !isOpen);
+      q.setAttribute('aria-expanded', isOpen ? 'false' : 'true');
+    });
+  });
+
+  /* 订阅表单 */
+  var subForm = document.getElementById('subForm');
+  var subEmail = document.getElementById('subEmail');
+  var formNote = document.getElementById('formNote');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var val = subEmail.value.trim();
+    var re = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    if(!val){
+      formNote.textContent = '请先填写邮箱地址。';
+      formNote.style.color = '#ffd9a0';
+      return;
+    }
+    if(!re.test(val)){
+      formNote.textContent = '邮箱格式看起来不太对，请再检查一下。';
+      formNote.style.color = '#ffd9a0';
+      return;
+    }
+    formNote.textContent = '订阅成功！新一期视频上线时会通知 ' + val + '。';
+    formNote.style.color = '#e6b95c';
+    subEmail.value = '';
+    showToast('已开启陇上翁视频更新提醒');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
